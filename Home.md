@@ -1,2 +1,3 @@
 Welcome to the concept wiki!
-# はじめてのWiki
+# はじめてのWiki:heart:
+👍 👏 🍣 
